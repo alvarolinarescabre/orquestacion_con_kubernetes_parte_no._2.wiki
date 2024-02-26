@@ -7,3 +7,5 @@
 - Verifique que todo esta funcionando.
 
 - Elimine todo.
+
+**NOTA:** Hacer todo con comandos declarativos.
